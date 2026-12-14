@@ -100,6 +100,13 @@ const Certificates = () => {
       issuer: "University of Sri Jayewardenepura",
       date: "2026",
       img: "/My-Portfolio-Website/cert14.jpg"
+    },
+    {
+      id: 15,
+      title: "Certificate for SDG Project Series 2026",
+      issuer: "Rotaract Club of Sabaragamuwa University of Sri Lanka",
+      date: "2026",
+      img: "/My-Portfolio-Website/cert15.jpg"
     }
   ]);
 
