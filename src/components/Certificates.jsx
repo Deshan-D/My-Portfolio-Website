@@ -8,7 +8,7 @@ const Certificates = () => {
       title: "Computer Hardware Technician",
       issuer: "Lalith Athulathmudali Vocational Training Center",
       date: "2024",
-      img: "https://placehold.co/800x600/e2e8f0/475569?text=Certificate+1"
+      img: "/My-Portfolio-Website/cert01.jpeg"
     },
     {
       id: 2,
