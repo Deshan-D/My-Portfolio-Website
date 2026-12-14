@@ -42,7 +42,7 @@ const Hero = () => {
             {showViewDropdown && (
               <div className="absolute top-full left-0 mt-2 w-64 bg-white border border-slate-200 rounded-xl shadow-xl overflow-hidden z-10">
                 <a 
-                  href={`${baseUrl}ui-ux-cv.pdf`} 
+                  href={`${baseUrl}UI UX CV.pdf`} 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition border-b border-slate-100"
@@ -51,25 +51,25 @@ const Hero = () => {
                   UI/UX Design CV
                 </a>
                 <a 
-                  href={`${baseUrl}pm-cv.pdf`} 
+                  href={`${baseUrl}22CIS0262_Web developer CV.pdf`} 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                   onClick={() => setShowViewDropdown(false)}
                 >
-                  Project Management CV
+                  Web Developer CV
                 </a>
                 <a 
-                  href={`${baseUrl}network-cv.pdf`} 
+                  href={`${baseUrl}22CIS0262_Full stack CV.pdf`} 
                   target="_blank" 
                   rel="noopener noreferrer" 
-                  className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition border-b border-slate-100"
+                  className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                   onClick={() => setShowViewDropdown(false)}
                 >
-                  Network CV
+                  Full Stack Developer CV
                 </a>
                 <a 
-                  href={`${baseUrl}qa-cv.pdf`} 
+                  href={`${baseUrl}22CIS0262_QA CV.pdf`} 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
@@ -97,7 +97,7 @@ const Hero = () => {
             {showDownloadDropdown && (
               <div className="absolute top-full left-0 mt-2 w-64 bg-white border border-slate-200 rounded-xl shadow-xl overflow-hidden z-10">
                 <a 
-                  href={`${baseUrl}ui-ux-cv.pdf`} 
+                  href={`${baseUrl}UI UX CV.pdf`} 
                   download="Deshan_UIUX_CV.pdf" 
                   className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition border-b border-slate-100"
                   onClick={() => setShowDownloadDropdown(false)}
@@ -105,23 +105,23 @@ const Hero = () => {
                   UI/UX Design CV
                 </a>
                 <a 
-                  href={`${baseUrl}pm-cv.pdf`} 
-                  download="Deshan_PM_CV.pdf" 
+                  href={`${baseUrl}22CIS0262_Web developer CV.pdf`} 
+                  download="Deshan_WebDeveloper_CV.pdf" 
                   className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                   onClick={() => setShowDownloadDropdown(false)}
                 >
-                  Project Management CV
+                  Web Developer CV
                 </a>
                 <a 
-                  href={`${baseUrl}network-cv.pdf`} 
-                  download="Deshan_Network_CV.pdf" 
-                  className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition border-b border-slate-100"
+                  href={`${baseUrl}22CIS0262_Full stack CV.pdf`} 
+                  download="Deshan_FullstackDeveloper_CV.pdf" 
+                  className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                   onClick={() => setShowDownloadDropdown(false)}
                 >
-                  Network CV
+                  Full Stack Developer CV
                 </a>
                 <a 
-                  href={`${baseUrl}qa-cv.pdf`} 
+                  href={`${baseUrl}22CIS0262_QA CV.pdf`} 
                   download="Deshan_QA_CV.pdf" 
                   className="block px-4 py-3 text-sm font-bold text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                   onClick={() => setShowDownloadDropdown(false)}
