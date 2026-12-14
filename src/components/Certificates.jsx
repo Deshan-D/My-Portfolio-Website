@@ -110,6 +110,8 @@ const Certificates = () => {
     }
   ]);
 
+  const [selectedCert, setSelectedCert] = useState(null);
+
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const [formData, setFormData] = useState({
@@ -152,14 +154,18 @@ const Certificates = () => {
       {/* Certificates Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {certificates.map((cert) => (
-          <div key={cert.id} className="bg-slate-50 rounded-xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-xl transition-all duration-300 group cursor-pointer">
+          <div 
+            key={cert.id} 
+            onClick={() => setSelectedCert(cert)}
+            className="bg-slate-50 rounded-xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-xl transition-all duration-300 group cursor-pointer"
+          >
             
-            {/* Image */}
-            <div className="relative overflow-hidden h-56 bg-slate-200 flex items-center justify-center">
+            {/* Image -  object-contain */}
+            <div className="relative overflow-hidden h-56 bg-slate-100 flex items-center justify-center p-2">
               <img 
                 src={cert.img} 
                 alt={cert.title} 
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" 
               />
             </div>
             
@@ -176,6 +182,39 @@ const Certificates = () => {
         ))}
       </div>
 
+      {/* Certificate Popup Modal */}
+      {selectedCert && (
+        <div 
+          onClick={() => setSelectedCert(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 backdrop-blur-sm px-4"
+        >
+          <div 
+            onClick={(e) => e.stopPropagation()}
+            className="bg-white p-6 rounded-2xl shadow-2xl max-w-3xl w-full relative"
+          >
+            <button 
+              onClick={() => setSelectedCert(null)} 
+              className="absolute top-4 right-4 text-slate-400 hover:text-red-500 transition text-xl"
+              aria-label="Close certificate preview"
+            >
+              <FaTimes />
+            </button>
+
+            <h3 className="text-xl font-bold text-slate-800 mb-1 pr-8">{selectedCert.title}</h3>
+            <p className="text-sm text-teal-600 font-semibold mb-4">{selectedCert.issuer} • {selectedCert.date}</p>
+
+            <div className="bg-slate-100 rounded-xl p-3 flex items-center justify-center max-h-[75vh] overflow-auto">
+              <img 
+                src={selectedCert.img} 
+                alt={selectedCert.title} 
+                className="max-w-full max-h-[70vh] object-contain rounded-lg"
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Add New Certificate Form Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 backdrop-blur-sm px-4">
           <div className="bg-white p-8 rounded-2xl shadow-2xl w-full max-w-md relative">
